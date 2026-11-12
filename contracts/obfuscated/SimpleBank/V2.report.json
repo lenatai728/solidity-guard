@@ -1,0 +1,350 @@
+{
+  "steps": [
+    {
+      "name": "strip-comments",
+      "status": "OK",
+      "summary": "comments removed"
+    },
+    {
+      "name": "insert",
+      "status": "OK",
+      "summary": "17 insertion sites in 8 functions (+39 AST statements)",
+      "insertedStatements": 39,
+      "sites": 17,
+      "modes": {
+        "garbage": 17
+      },
+      "rolledBack": 0,
+      "functions": [
+        {
+          "function": "SimpleBank.constructor",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.deposit",
+          "sites": 3
+        },
+        {
+          "function": "SimpleBank.withdraw",
+          "sites": 4
+        },
+        {
+          "function": "SimpleBank.collectFees",
+          "sites": 2
+        },
+        {
+          "function": "SimpleBank.balanceOf",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.bankBalance",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.quoteFee",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.computeFee",
+          "sites": 4
+        }
+      ],
+      "skipped": []
+    },
+    {
+      "name": "opaque",
+      "status": "OK",
+      "summary": "10 insertion sites in 5 functions (+29 AST statements), 3 function(s) skipped",
+      "insertedStatements": 29,
+      "sites": 10,
+      "modes": {
+        "bogus": 10
+      },
+      "rolledBack": 3,
+      "functions": [
+        {
+          "function": "SimpleBank.constructor",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.collectFees",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.bankBalance",
+          "sites": 3
+        },
+        {
+          "function": "SimpleBank.quoteFee",
+          "sites": 1
+        },
+        {
+          "function": "SimpleBank.computeFee",
+          "sites": 4
+        }
+      ],
+      "skipped": [
+        {
+          "kind": "function",
+          "name": "SimpleBank.deposit",
+          "reason": "rolled back: ParserError: Expected ';' but got '}'"
+        },
+        {
+          "kind": "function",
+          "name": "SimpleBank.withdraw",
+          "reason": "rolled back: ParserError: Expected ';' but got '}'"
+        },
+        {
+          "kind": "function",
+          "name": "SimpleBank.balanceOf",
+          "reason": "rolled back: ParserError: Expected ';' but got '}'"
+        }
+      ]
+    },
+    {
+      "name": "rename",
+      "status": "OK",
+      "summary": "39 identifiers renamed, 0 skipped, 8 public-interface items preserved",
+      "renamed": 39,
+      "skipped": [],
+      "details": [
+        {
+          "kind": "state-var",
+          "from": "balances",
+          "to": "a1",
+          "references": 4
+        },
+        {
+          "kind": "state-var",
+          "from": "totalDeposits",
+          "to": "b1",
+          "references": 3
+        },
+        {
+          "kind": "modifier",
+          "from": "onlyOwner",
+          "to": "c1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "chk",
+          "to": "d1",
+          "references": 2
+        },
+        {
+          "kind": "local",
+          "from": "amount",
+          "to": "e1",
+          "references": 8
+        },
+        {
+          "kind": "local",
+          "from": "aux",
+          "to": "f1",
+          "references": 0
+        },
+        {
+          "kind": "local",
+          "from": "cur",
+          "to": "g1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "salt",
+          "to": "h1",
+          "references": 1
+        },
+        {
+          "kind": "param",
+          "from": "amount",
+          "to": "i1",
+          "references": 12
+        },
+        {
+          "kind": "local",
+          "from": "available",
+          "to": "j1",
+          "references": 4
+        },
+        {
+          "kind": "local",
+          "from": "mix6",
+          "to": "k1",
+          "references": 0
+        },
+        {
+          "kind": "local",
+          "from": "fee",
+          "to": "l1",
+          "references": 5
+        },
+        {
+          "kind": "local",
+          "from": "tail2",
+          "to": "m1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "payout",
+          "to": "n1",
+          "references": 3
+        },
+        {
+          "kind": "local",
+          "from": "ok",
+          "to": "o1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "probe6",
+          "to": "p1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "acc2",
+          "to": "q1",
+          "references": 0
+        },
+        {
+          "kind": "local",
+          "from": "cur7",
+          "to": "r1",
+          "references": 9
+        },
+        {
+          "kind": "local",
+          "from": "delta5",
+          "to": "s1",
+          "references": 2
+        },
+        {
+          "kind": "local",
+          "from": "f",
+          "to": "t1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "cur6",
+          "to": "u1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "ok",
+          "to": "v1",
+          "references": 1
+        },
+        {
+          "kind": "param",
+          "from": "user",
+          "to": "w1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "chk9",
+          "to": "x1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "tmp",
+          "to": "y1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "delta",
+          "to": "z1",
+          "references": 9
+        },
+        {
+          "kind": "local",
+          "from": "mask7",
+          "to": "a2",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "aux8",
+          "to": "b2",
+          "references": 1
+        },
+        {
+          "kind": "param",
+          "from": "amount",
+          "to": "c2",
+          "references": 7
+        },
+        {
+          "kind": "local",
+          "from": "head8",
+          "to": "d2",
+          "references": 2
+        },
+        {
+          "kind": "local",
+          "from": "buf",
+          "to": "e2",
+          "references": 0
+        },
+        {
+          "kind": "function",
+          "from": "computeFee",
+          "to": "f2",
+          "references": 2
+        },
+        {
+          "kind": "param",
+          "from": "amount",
+          "to": "g2",
+          "references": 17
+        },
+        {
+          "kind": "local",
+          "from": "fee",
+          "to": "h2",
+          "references": 14
+        },
+        {
+          "kind": "local",
+          "from": "acc8",
+          "to": "i2",
+          "references": 5
+        },
+        {
+          "kind": "local",
+          "from": "cur5",
+          "to": "j2",
+          "references": 3
+        },
+        {
+          "kind": "local",
+          "from": "mask",
+          "to": "k2",
+          "references": 0
+        },
+        {
+          "kind": "local",
+          "from": "scratch",
+          "to": "l2",
+          "references": 2
+        },
+        {
+          "kind": "local",
+          "from": "cur9",
+          "to": "m2",
+          "references": 0
+        }
+      ]
+    }
+  ],
+  "abi": "compatible",
+  "timeMs": 1393
+}

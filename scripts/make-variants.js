@@ -17,6 +17,7 @@ for (const file of fs.readdirSync(origDir).filter((f) => f.endsWith('.sol'))) {
     try {
       const { source, report } = obfuscate(src, { steps, seed: SEED, nameStyle: 'seq' });
       fs.writeFileSync(path.join(outDir, `${id}.sol`), source);
+      fs.writeFileSync(path.join(outDir, `${id}.report.json`), JSON.stringify(report, null, 2));
       console.log(`[OK]   ${name}/${id}  (${steps.join('+')}, ${report.timeMs} ms)`);
     } catch (e) {
       console.error(`[FAIL] ${name}/${id}: ${e.message.split('\n')[0]}`);
