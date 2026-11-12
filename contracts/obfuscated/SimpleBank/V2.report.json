@@ -54,20 +54,33 @@
     {
       "name": "opaque",
       "status": "OK",
-      "summary": "10 insertion sites in 5 functions (+29 AST statements), 3 function(s) skipped",
-      "insertedStatements": 29,
-      "sites": 10,
+      "summary": "22 insertion sites in 8 functions (+61 AST statements)",
+      "insertedStatements": 61,
+      "sites": 22,
       "modes": {
-        "bogus": 10
+        "bogus": 15,
+        "wrap": 7
       },
-      "rolledBack": 3,
+      "rolledBack": 0,
       "functions": [
         {
           "function": "SimpleBank.constructor",
           "sites": 1
         },
         {
+          "function": "SimpleBank.deposit",
+          "sites": 4
+        },
+        {
+          "function": "SimpleBank.withdraw",
+          "sites": 4
+        },
+        {
           "function": "SimpleBank.collectFees",
+          "sites": 4
+        },
+        {
+          "function": "SimpleBank.balanceOf",
           "sites": 1
         },
         {
@@ -83,29 +96,13 @@
           "sites": 4
         }
       ],
-      "skipped": [
-        {
-          "kind": "function",
-          "name": "SimpleBank.deposit",
-          "reason": "rolled back: ParserError: Expected ';' but got '}'"
-        },
-        {
-          "kind": "function",
-          "name": "SimpleBank.withdraw",
-          "reason": "rolled back: ParserError: Expected ';' but got '}'"
-        },
-        {
-          "kind": "function",
-          "name": "SimpleBank.balanceOf",
-          "reason": "rolled back: ParserError: Expected ';' but got '}'"
-        }
-      ]
+      "skipped": []
     },
     {
       "name": "rename",
       "status": "OK",
-      "summary": "39 identifiers renamed, 0 skipped, 8 public-interface items preserved",
-      "renamed": 39,
+      "summary": "43 identifiers renamed, 0 skipped, 8 public-interface items preserved",
+      "renamed": 43,
       "skipped": [],
       "details": [
         {
@@ -136,215 +133,239 @@
           "kind": "local",
           "from": "amount",
           "to": "e1",
-          "references": 8
+          "references": 16
         },
         {
           "kind": "local",
           "from": "aux",
           "to": "f1",
-          "references": 0
+          "references": 2
         },
         {
           "kind": "local",
           "from": "cur",
           "to": "g1",
+          "references": 3
+        },
+        {
+          "kind": "local",
+          "from": "mix1",
+          "to": "h1",
           "references": 1
         },
         {
           "kind": "local",
           "from": "salt",
-          "to": "h1",
-          "references": 1
+          "to": "i1",
+          "references": 7
         },
         {
           "kind": "param",
           "from": "amount",
-          "to": "i1",
-          "references": 12
+          "to": "j1",
+          "references": 18
         },
         {
           "kind": "local",
           "from": "available",
-          "to": "j1",
-          "references": 4
+          "to": "k1",
+          "references": 6
         },
         {
           "kind": "local",
           "from": "mix6",
-          "to": "k1",
-          "references": 0
+          "to": "l1",
+          "references": 2
         },
         {
           "kind": "local",
           "from": "fee",
-          "to": "l1",
-          "references": 5
+          "to": "m1",
+          "references": 7
         },
         {
           "kind": "local",
           "from": "tail2",
-          "to": "m1",
-          "references": 1
-        },
-        {
-          "kind": "local",
-          "from": "payout",
           "to": "n1",
           "references": 3
         },
         {
           "kind": "local",
-          "from": "ok",
+          "from": "payout",
           "to": "o1",
-          "references": 1
+          "references": 3
         },
         {
           "kind": "local",
-          "from": "probe6",
+          "from": "ok",
           "to": "p1",
           "references": 1
         },
         {
           "kind": "local",
-          "from": "acc2",
+          "from": "probe6",
           "to": "q1",
+          "references": 1
+        },
+        {
+          "kind": "local",
+          "from": "probe1",
+          "to": "r1",
+          "references": 2
+        },
+        {
+          "kind": "local",
+          "from": "acc2",
+          "to": "s1",
           "references": 0
         },
         {
           "kind": "local",
+          "from": "head3",
+          "to": "t1",
+          "references": 2
+        },
+        {
+          "kind": "local",
           "from": "cur7",
-          "to": "r1",
+          "to": "u1",
           "references": 9
         },
         {
           "kind": "local",
           "from": "delta5",
-          "to": "s1",
-          "references": 2
+          "to": "v1",
+          "references": 8
         },
         {
           "kind": "local",
           "from": "f",
-          "to": "t1",
-          "references": 1
+          "to": "w1",
+          "references": 7
         },
         {
           "kind": "local",
           "from": "cur6",
-          "to": "u1",
-          "references": 1
+          "to": "x1",
+          "references": 7
         },
         {
           "kind": "local",
           "from": "ok",
-          "to": "v1",
+          "to": "y1",
           "references": 1
         },
         {
           "kind": "param",
           "from": "user",
-          "to": "w1",
+          "to": "z1",
           "references": 1
         },
         {
           "kind": "local",
           "from": "chk9",
-          "to": "x1",
+          "to": "a2",
+          "references": 5
+        },
+        {
+          "kind": "local",
+          "from": "mask6",
+          "to": "b2",
           "references": 1
         },
         {
           "kind": "local",
           "from": "tmp",
-          "to": "y1",
+          "to": "c2",
           "references": 1
         },
         {
           "kind": "local",
           "from": "delta",
-          "to": "z1",
+          "to": "d2",
           "references": 9
         },
         {
           "kind": "local",
           "from": "mask7",
-          "to": "a2",
+          "to": "e2",
           "references": 1
         },
         {
           "kind": "local",
           "from": "aux8",
-          "to": "b2",
+          "to": "f2",
           "references": 1
         },
         {
           "kind": "param",
           "from": "amount",
-          "to": "c2",
+          "to": "g2",
           "references": 7
         },
         {
           "kind": "local",
           "from": "head8",
-          "to": "d2",
+          "to": "h2",
           "references": 2
         },
         {
           "kind": "local",
           "from": "buf",
-          "to": "e2",
+          "to": "i2",
           "references": 0
         },
         {
           "kind": "function",
           "from": "computeFee",
-          "to": "f2",
+          "to": "j2",
           "references": 2
         },
         {
           "kind": "param",
           "from": "amount",
-          "to": "g2",
+          "to": "k2",
           "references": 17
         },
         {
           "kind": "local",
           "from": "fee",
-          "to": "h2",
+          "to": "l2",
           "references": 14
         },
         {
           "kind": "local",
           "from": "acc8",
-          "to": "i2",
+          "to": "m2",
           "references": 5
         },
         {
           "kind": "local",
           "from": "cur5",
-          "to": "j2",
+          "to": "n2",
           "references": 3
         },
         {
           "kind": "local",
           "from": "mask",
-          "to": "k2",
+          "to": "o2",
           "references": 0
         },
         {
           "kind": "local",
           "from": "scratch",
-          "to": "l2",
+          "to": "p2",
           "references": 2
         },
         {
           "kind": "local",
           "from": "cur9",
-          "to": "m2",
+          "to": "q2",
           "references": 0
         }
       ]
     }
   ],
   "abi": "compatible",
-  "timeMs": 1393
+  "timeMs": 1242
 }

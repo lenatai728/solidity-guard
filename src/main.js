@@ -18,6 +18,8 @@ Usage: node src/main.js <input.sol> [options]
   --name-style S      seq | hex | conf   (default seq)
   --density D         insertion density: low | medium | high   (default medium)
   --insert-names S    names of inserted locals: natural | prefixed (default natural)
+  --flatten-encode <mode> State encoding for control-flow flattening: none | xor (default: none)
+  --split-blocks <n>        Split basic blocks into n pieces during flattening, 0 = off (default: 3)
   --no-loops          do not insert code inside loops
   --keep-comments     do not strip comments
   --minify            remove indentation and blank lines
@@ -34,6 +36,8 @@ function main() {
         output: { type: 'string', short: 'o' }, seed: { type: 'string' },
         'name-style': { type: 'string' }, 'keep-comments': { type: 'boolean' },
         density: { type: 'string' }, 'insert-names': { type: 'string' }, 'no-loops': { type: 'boolean' },
+        'flatten-encode': { type: 'string', default: 'none' },
+        'split-blocks': { type: 'string', default: '3' },
         minify: { type: 'boolean' }, help: { type: 'boolean', short: 'h' },
       },
     });
@@ -49,6 +53,17 @@ function main() {
   let source;
   try { source = fs.readFileSync(input, 'utf8'); } catch (e) { console.error(`[ERROR] cannot read ${input}`); process.exit(2); }
 
+  const flattenEncode = values['flatten-encode'] ?? 'none';
+  if (flattenEncode !== 'none' && flattenEncode !== 'xor') {
+    console.error(`Invalid --flatten-encode value "${flattenEncode}". Expected "none" or "xor".`);
+    process.exit(1);
+  }
+  const splitBlocks = Number(values['split-blocks'] ?? 3);
+  if (!Number.isInteger(splitBlocks) || splitBlocks < 0) {
+    console.error(`[ERROR] Invalid --split-blocks "${values['split-blocks']}". Expected a non-negative integer (0 = off).`);
+    process.exit(1);
+  }
+
   let result;
   try {
     result = obfuscate(source, {
@@ -57,6 +72,8 @@ function main() {
       allowMissing: Boolean(values.all),
       density: values.density ?? 'medium',
       insertNames: values['insert-names'] ?? 'natural',
+      flattenEncode,
+      splitBlocks,
       allowLoops: !values['no-loops'],
     });
   } catch (e) { console.error(`[ERROR] ${e.message}`); process.exit(1); }

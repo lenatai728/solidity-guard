@@ -25,3 +25,17 @@ node src/main.js contracts/original/SimpleBank.sol --insert --opaque --rename -o
 ```npm run variants```
 ## 3. run all tests (equivalence + rename hard cases)
 ```npm test```
+
+# BATCH 3
+## 1. compile the original SimpleBank.sol into V2.sol
+```
+node src/main.js contracts/original/SimpleBank.sol --flatten -o tmp/flat.sol
+node src/main.js contracts/original/SimpleBank.sol --flatten --flatten-encode xor -o tmp/flatx.sol
+node src/main.js contracts/original/SimpleBank.sol --all -o contracts/obfuscated/SimpleBank/V3.sol
+```
+## 2. generate variants in bulk
+```npm run variants```
+## 3. run control-flow flattening tests only
+```npx hardhat test --no-compile --grep "flattening"```
+## 4. run all tests (equivalence + rename hard cases)
+```npm test```
