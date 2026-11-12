@@ -1,0 +1,21 @@
+{
+  "name": "solidityguard",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "variants": "node scripts/make-variants.js",
+    "test": "hardhat test --no-compile",
+    "obfuscate": "node src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "solc": "^0.8.24"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.29.2"
+  }
+}
