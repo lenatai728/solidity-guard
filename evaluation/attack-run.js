@@ -44,19 +44,7 @@ function combined(src, map) {
   const t0 = now();
   const stage = D.applyDecisions(src, map);
 
-  // TODO: debug
-  fs.writeFileSync(
-    path.join(attackDir, 'debug-after-decisions.sol'),
-    stage.source
-  );
-
   const r = D.removeDeadCode(stage.source);
-
-  // TODO: debug
-  fs.writeFileSync(
-    path.join(attackDir, 'debug-after-deadcode.sol'),
-    r.source
-  );
 
   const ms = now() - t0;
   if (r.broke) console.warn(`  WARN dead-code removal stopped early: ${r.broke}`);
