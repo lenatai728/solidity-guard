@@ -53,7 +53,7 @@ npx hardhat test --no-compile --grep "Voting and Escrow"
 npm test
 ```
 
-# BATCH 5 (Evaluation of resilience)
+# BATCH 5 (Evaluation)
 ## 1. Setup python virtual environment
 ```
 python3 -m venv .venv
