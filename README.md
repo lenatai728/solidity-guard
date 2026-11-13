@@ -1,11 +1,16 @@
-# Setup
+# Setup (Linux/MacOS) at project repo root
+## 1. Install and use Node.js 20 LTS
+```
+nvm install 20 && nvm use 20
+```
+## 2. install npm
 ```
 npm install
 ```
 # BATCH 1 (Identifier Renaming)
 ## 1. compile the original SimpleBank.sol into V1.sol
 ```
-npm run obfuscate contracts/original/SimpleBank.sol --rename -o contracts/obfuscated/SimpleBank/V1.sol
+node src/main.js contracts/original/SimpleBank.sol --rename -o contracts/obfuscated/SimpleBank/V1.sol
 ```
 ## 2. generate variants in bulk
 ```npm run variants```
