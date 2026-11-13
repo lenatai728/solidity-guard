@@ -39,3 +39,12 @@ node src/main.js contracts/original/SimpleBank.sol --all -o contracts/obfuscated
 ```npx hardhat test --no-compile --grep "flattening"```
 ## 4. run all tests (equivalence + rename hard cases)
 ```npm test```
+
+# BATCH 4
+```
+node src/main.js contracts/original/Voting.sol --all -o tmp/voting-all.sol
+node src/main.js contracts/original/Escrow.sol --all --flatten-encode xor -o tmp/escrow-all.sol
+npm run variants
+npx hardhat test --no-compile --grep "Voting and Escrow"
+npm test
+```

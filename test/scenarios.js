@@ -1,5 +1,6 @@
 'use strict';
 const { ethers } = require('hardhat');
+const { runVoting, runEscrow, VOTING_PLANS, ESCROW_PLANS } = require('./helpers/contract-plans');
 const E = (x) => ethers.parseEther(String(x));
 
 module.exports = {
@@ -35,4 +36,8 @@ module.exports = {
     }
     return t;
   },
+
+  // full-coverage single-deployment scenarios; the other plans run in contracts.test.js
+  Voting: (ctx) => runVoting(ctx, VOTING_PLANS[0]),
+  Escrow: (ctx) => runEscrow(ctx, ESCROW_PLANS[0]),
 };
