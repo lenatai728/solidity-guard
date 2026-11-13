@@ -1,5 +1,5 @@
 {
-  "ms": 1617.915708,
+  "ms": 1748.70325,
   "rolledBack": 0,
   "flattened": 2,
   "skipped": 6,
@@ -20,14 +20,56 @@
             "blocks": 2,
             "hoisted": 1,
             "renamed": 0,
-            "encode": "xor"
+            "encode": "xor",
+            "edges": 1,
+            "edgeList": [
+              [
+                3715,
+                7519
+              ]
+            ]
           },
           {
             "name": "SimpleBank.computeFee",
             "blocks": 7,
             "hoisted": 1,
             "renamed": 0,
-            "encode": "xor"
+            "encode": "xor",
+            "edges": 8,
+            "edgeList": [
+              [
+                3323,
+                7844
+              ],
+              [
+                8481,
+                3127
+              ],
+              [
+                8481,
+                7128
+              ],
+              [
+                7459,
+                7844
+              ],
+              [
+                3536,
+                3323
+              ],
+              [
+                3536,
+                8481
+              ],
+              [
+                3127,
+                7459
+              ],
+              [
+                7128,
+                7459
+              ]
+            ]
           }
         ],
         "skipped": [
@@ -459,6 +501,6 @@
       }
     ],
     "abi": "compatible",
-    "timeMs": 1618
+    "timeMs": 1749
   }
 }

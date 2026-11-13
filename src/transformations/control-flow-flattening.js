@@ -20,7 +20,7 @@ const STATEMENT_NODES = new Set([
   'EmitStatement', 'RevertStatement', 'TryStatement', 'InlineAssembly',
 ]);
 
-class Skip extends Error {}
+class Skip extends Error { }
 const skip = (m) => new Skip(m);
 
 // ---------------------------------------------------------------- compile
@@ -386,7 +386,7 @@ function flattenFunction(fn, buf, src, cfg, rng) {
   const num = new Map();
   const taken = new Set();
   for (const b of blocks) {
-    for (;;) {
+    for (; ;) {
       const v = 100 + Math.floor(rng() * 9900);
       if (!taken.has(v)) { taken.add(v); num.set(b, v); break; }
     }
@@ -397,10 +397,19 @@ function flattenFunction(fn, buf, src, cfg, rng) {
     [order[i], order[j]] = [order[j], order[i]];
   }
 
+  // const S = fresh(used, '_s');
+  // const go = (from, to) => (cfg.encode === 'xor'
+  //   ? `${S} = ${S} ^ 0x${(num.get(from) ^ num.get(to)).toString(16)};`
+  //   : `${S} = ${num.get(to)};`);
+
   const S = fresh(used, '_s');
-  const go = (from, to) => (cfg.encode === 'xor'
-    ? `${S} = ${S} ^ 0x${(num.get(from) ^ num.get(to)).toString(16)};`
-    : `${S} = ${num.get(to)};`);
+  const edgeList = []; // ground truth for the evaluation: [fromState, toState]
+  const go = (from, to) => {
+    edgeList.push([num.get(from), num.get(to)]);
+    return cfg.encode === 'xor'
+      ? `${S} = ${S} ^ 0x${(num.get(from) ^ num.get(to)).toString(16)};`
+      : `${S} = ${num.get(to)};`;
+  };
 
   // 8. emit
   const fnIndent = lineIndent(buf, nodeRange(fn).start);
@@ -429,7 +438,8 @@ function flattenFunction(fn, buf, src, cfg, rng) {
     start: br.start + 1,
     end: br.end - 1,
     text,
-    info: { blocks: blocks.length, hoisted: hoisted.length, renamed, encode: cfg.encode },
+    info: { blocks: blocks.length, hoisted: hoisted.length, renamed, encode: cfg.encode, edges: edgeList.length, edgeList },
+    // info: { blocks: blocks.length, hoisted: hoisted.length, renamed, encode: cfg.encode },
   };
 }
 

@@ -15,6 +15,13 @@ for (const g of gas) {
   row[`gas.${g.opt}.deploy`] = g.deploy;
   row[`gas.${g.opt}.sequence`] = g.sequence;
   for (const [fn, v] of Object.entries(g.fn)) row[`gas.${g.opt}.fn.${fn}`] = v;
+
+  const resilience = fs.existsSync(path.join(cfg.OUT, 'resilience.json')) ? read('resilience.json') : [];
+  for (const g of resilience) {
+    const row = rows.get(key(g));
+    if (!row) continue;
+    for (const [k, v] of Object.entries(g)) if (k.startsWith('resilience.')) row[k] = v;
+  }
 }
 
 function stats(xs) {
@@ -65,6 +72,21 @@ for (const c of cfg.CONTRACTS) {
     const s = summary[c][v.id];
     const cells = COLS.map(([k, , d]) => (s[k] ? `${s[k].mean.toFixed(d)} ± ${s[k].sd.toFixed(d)}` : '-'));
     md += `| ${v.id} | ${cells.join(' | ')} |\n`;
+  }
+}
+const RCOLS = [
+  ['resilience.dead.removedPct', 'dead-only removed', 2], ['resilience.combined.removedPct', 'z3+dead removed', 2],
+  ['resilience.z3.identifiedPct', 'z3 identified', 2], ['resilience.z3.timeouts', 'z3 timeouts', 1],
+  ['resilience.dispatch.naive.recall', 'naive recall', 2], ['resilience.dispatch.aware.recall', 'aware recall', 2],
+  ['resilience.similarity.raw', 'sim raw', 3], ['resilience.similarity.afterAttack', 'sim after attack', 3],
+  ['resilience.optimizer.sizeResidual', 'opt. size residual', 2], ['resilience.optimizer.jumpiResidual', 'opt. JUMPI residual', 2],
+];
+md += '\n# Resilience (automated attacks)\n';
+for (const c of cfg.CONTRACTS) {
+  md += `\n## ${c}\n\n| variant | ${RCOLS.map((x) => x[1]).join(' | ')} |\n|---|${RCOLS.map(() => '---').join('|')}|\n`;
+  for (const v of cfg.VARIANTS) {
+    const s = summary[c][v.id];
+    md += `| ${v.id} | ${RCOLS.map(([k, , d]) => (s[k] ? `${s[k].mean.toFixed(d)} ± ${s[k].sd.toFixed(d)}` : '-')).join(' | ')} |\n`;
   }
 }
 fs.writeFileSync(path.join(cfg.OUT, 'summary.md'), md);

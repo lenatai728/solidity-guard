@@ -1,0 +1,122 @@
+{
+  "SimpleBank|none|1337": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|none|101": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|none|202": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|none|303": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|none|404": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|xor|1337": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|xor|101": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|xor|202": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|xor|303": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "SimpleBank|xor|404": {
+    "statements": 60,
+    "ifs": 13
+  },
+  "Voting|none|1337": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|none|101": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|none|202": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|none|303": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|none|404": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|xor|1337": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|xor|101": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|xor|202": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|xor|303": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Voting|xor|404": {
+    "statements": 295,
+    "ifs": 98
+  },
+  "Escrow|none|1337": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|none|101": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|none|202": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|none|303": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|none|404": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|xor|1337": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|xor|101": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|xor|202": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|xor|303": {
+    "statements": 217,
+    "ifs": 74
+  },
+  "Escrow|xor|404": {
+    "statements": 217,
+    "ifs": 74
+  }
+}

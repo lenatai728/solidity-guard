@@ -11,7 +11,12 @@
     "eval:gas": "hardhat run --no-compile evaluation/gas.js",
     "eval:aggregate": "node evaluation/aggregate.js",
     "eval:plot": "python3 evaluation/plot.py",
-    "eval": "npm run eval:generate && npm run eval:metrics && npm run eval:gas && npm run eval:aggregate && npm run eval:plot"
+    "eval:attack:extract": "node evaluation/attack-extract.js",
+    "eval:attack:z3": "python3 evaluation/attack_z3.py",
+    "eval:attack:run": "node evaluation/attack-run.js",
+    "eval:attacks": "npm run eval:attack:extract && npm run eval:attack:z3 && npm run eval:attack:run",
+    "eval:plot:resilience": "python3 evaluation/plot_resilience.py",
+    "eval": "npm run eval:generate && npm run eval:metrics && npm run eval:gas && npm run eval:attacks && npm run eval:aggregate && npm run eval:plot && npm run eval:plot:resilience"
   },
   "keywords": [],
   "author": "",

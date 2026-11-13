@@ -3,3 +3,4 @@ cache/
 artifacts/
 evaluation/results/*.tmp
 .venv/
+tmp/

@@ -1,5 +1,5 @@
 {
-  "ms": 6200.131083,
+  "ms": 6498.005084,
   "rolledBack": 0,
   "flattened": 13,
   "skipped": 3,
@@ -20,91 +20,446 @@
             "blocks": 6,
             "hoisted": 1,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 7,
+            "edgeList": [
+              [
+                4129,
+                8422
+              ],
+              [
+                121,
+                6398
+              ],
+              [
+                8163,
+                4129
+              ],
+              [
+                8163,
+                8422
+              ],
+              [
+                8422,
+                7087
+              ],
+              [
+                8422,
+                121
+              ],
+              [
+                7087,
+                121
+              ]
+            ]
           },
           {
             "name": "Voting.registerVoter",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 3,
+            "edgeList": [
+              [
+                1468,
+                7766
+              ],
+              [
+                1468,
+                1709
+              ],
+              [
+                7766,
+                1709
+              ]
+            ]
           },
           {
             "name": "Voting.registerMany",
             "blocks": 7,
             "hoisted": 1,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 8,
+            "edgeList": [
+              [
+                1882,
+                4620
+              ],
+              [
+                5050,
+                6648
+              ],
+              [
+                6648,
+                4620
+              ],
+              [
+                4620,
+                5050
+              ],
+              [
+                4620,
+                6965
+              ],
+              [
+                9606,
+                5655
+              ],
+              [
+                9606,
+                1882
+              ],
+              [
+                5655,
+                1882
+              ]
+            ]
           },
           {
             "name": "Voting._register",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 3,
+            "edgeList": [
+              [
+                5631,
+                275
+              ],
+              [
+                5631,
+                4079
+              ],
+              [
+                275,
+                4079
+              ]
+            ]
           },
           {
             "name": "Voting.openVoting",
             "blocks": 5,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 6,
+            "edgeList": [
+              [
+                8176,
+                2868
+              ],
+              [
+                8176,
+                7667
+              ],
+              [
+                2868,
+                7667
+              ],
+              [
+                7667,
+                771
+              ],
+              [
+                7667,
+                1915
+              ],
+              [
+                771,
+                1915
+              ]
+            ]
           },
           {
             "name": "Voting.vote",
             "blocks": 10,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 13,
+            "edgeList": [
+              [
+                4392,
+                8688
+              ],
+              [
+                9486,
+                4392
+              ],
+              [
+                9486,
+                8688
+              ],
+              [
+                1599,
+                205
+              ],
+              [
+                8842,
+                6056
+              ],
+              [
+                205,
+                8507
+              ],
+              [
+                205,
+                8842
+              ],
+              [
+                1025,
+                9203
+              ],
+              [
+                8507,
+                8842
+              ],
+              [
+                8688,
+                1025
+              ],
+              [
+                8688,
+                9203
+              ],
+              [
+                9203,
+                1599
+              ],
+              [
+                9203,
+                205
+              ]
+            ]
           },
           {
             "name": "Voting.closeVoting",
             "blocks": 4,
             "hoisted": 1,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 4,
+            "edgeList": [
+              [
+                964,
+                6799
+              ],
+              [
+                6799,
+                7653
+              ],
+              [
+                3811,
+                964
+              ],
+              [
+                3811,
+                6799
+              ]
+            ]
           },
           {
             "name": "Voting._leader",
             "blocks": 7,
             "hoisted": 3,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 8,
+            "edgeList": [
+              [
+                5516,
+                6751
+              ],
+              [
+                5516,
+                9196
+              ],
+              [
+                9196,
+                4260
+              ],
+              [
+                4260,
+                2620
+              ],
+              [
+                8295,
+                2620
+              ],
+              [
+                2620,
+                5516
+              ],
+              [
+                2620,
+                8970
+              ],
+              [
+                6751,
+                9196
+              ]
+            ]
           },
           {
             "name": "Voting.winner",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 3,
+            "edgeList": [
+              [
+                5038,
+                8259
+              ],
+              [
+                5038,
+                1855
+              ],
+              [
+                8259,
+                1855
+              ]
+            ]
           },
           {
             "name": "Voting.outcome",
             "blocks": 15,
             "hoisted": 3,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 16,
+            "edgeList": [
+              [
+                9153,
+                6154
+              ],
+              [
+                1920,
+                6154
+              ],
+              [
+                9362,
+                5660
+              ],
+              [
+                9362,
+                7972
+              ],
+              [
+                1706,
+                1399
+              ],
+              [
+                331,
+                4667
+              ],
+              [
+                331,
+                9362
+              ],
+              [
+                5753,
+                1706
+              ],
+              [
+                5753,
+                1399
+              ],
+              [
+                6154,
+                5753
+              ],
+              [
+                6154,
+                331
+              ],
+              [
+                7972,
+                8276
+              ],
+              [
+                7972,
+                4134
+              ],
+              [
+                1235,
+                2607
+              ],
+              [
+                1235,
+                9153
+              ],
+              [
+                1399,
+                1920
+              ]
+            ]
           },
           {
             "name": "Voting.turnout",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 2,
+            "edgeList": [
+              [
+                1521,
+                9071
+              ],
+              [
+                1521,
+                7344
+              ]
+            ]
           },
           {
             "name": "Voting.tallyOf",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 3,
+            "edgeList": [
+              [
+                2653,
+                9220
+              ],
+              [
+                9064,
+                2653
+              ],
+              [
+                9064,
+                9220
+              ]
+            ]
           },
           {
             "name": "Voting.candidateName",
             "blocks": 3,
             "hoisted": 0,
             "renamed": 0,
-            "encode": "none"
+            "encode": "none",
+            "edges": 3,
+            "edgeList": [
+              [
+                7528,
+                7975
+              ],
+              [
+                6748,
+                7528
+              ],
+              [
+                6748,
+                7975
+              ]
+            ]
           }
         ],
         "skipped": [
@@ -1071,6 +1426,6 @@
       }
     ],
     "abi": "compatible",
-    "timeMs": 6200
+    "timeMs": 6498
   }
 }

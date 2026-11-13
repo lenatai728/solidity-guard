@@ -1,5 +1,5 @@
 {
-  "ms": 1821.086875,
+  "ms": 1798.667917,
   "rolledBack": 0,
   "flattened": 0,
   "skipped": 4,
@@ -403,6 +403,6 @@
       }
     ],
     "abi": "compatible",
-    "timeMs": 1821
+    "timeMs": 1798
   }
 }
