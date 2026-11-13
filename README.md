@@ -89,7 +89,7 @@ npm run eval:attacks
 npm run eval:aggregate
 npm run eval:plot:resilience
 ```
-## Full evaluation (potency, stealth, cost and efficiency)
+## Full evaluation (potency, stealth, cost, efficiency, resilience)
 ### 1. Run experiment (set with 5 seeds) 
 ```
 EVAL_SEEDS=5 npm run eval:generate
