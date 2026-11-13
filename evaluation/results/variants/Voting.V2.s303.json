@@ -1,0 +1,675 @@
+{
+  "ms": 2173.555625,
+  "rolledBack": 0,
+  "flattened": 0,
+  "skipped": 0,
+  "report": {
+    "steps": [
+      {
+        "name": "strip-comments",
+        "status": "OK",
+        "summary": "comments removed"
+      },
+      {
+        "name": "insert",
+        "status": "OK",
+        "summary": "28 insertion sites in 16 functions (+64 AST statements)",
+        "insertedStatements": 64,
+        "sites": 28,
+        "modes": {
+          "garbage": 28
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "Voting.constructor",
+            "sites": 1
+          },
+          {
+            "function": "Voting.addCandidate",
+            "sites": 3
+          },
+          {
+            "function": "Voting.registerVoter",
+            "sites": 2
+          },
+          {
+            "function": "Voting.registerMany",
+            "sites": 1
+          },
+          {
+            "function": "Voting._register",
+            "sites": 2
+          },
+          {
+            "function": "Voting.openVoting",
+            "sites": 1
+          },
+          {
+            "function": "Voting.vote",
+            "sites": 4
+          },
+          {
+            "function": "Voting.closeVoting",
+            "sites": 1
+          },
+          {
+            "function": "Voting._leader",
+            "sites": 2
+          },
+          {
+            "function": "Voting.winner",
+            "sites": 1
+          },
+          {
+            "function": "Voting.outcome",
+            "sites": 4
+          },
+          {
+            "function": "Voting.turnout",
+            "sites": 1
+          },
+          {
+            "function": "Voting.tallyOf",
+            "sites": 1
+          },
+          {
+            "function": "Voting.candidateName",
+            "sites": 2
+          },
+          {
+            "function": "Voting.hasVoted",
+            "sites": 1
+          },
+          {
+            "function": "Voting.isRegistered",
+            "sites": 1
+          }
+        ],
+        "skipped": []
+      },
+      {
+        "name": "opaque",
+        "status": "OK",
+        "summary": "44 insertion sites in 16 functions (+140 AST statements)",
+        "insertedStatements": 140,
+        "sites": 44,
+        "modes": {
+          "bogus": 36,
+          "wrap": 8
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "Voting.constructor",
+            "sites": 2
+          },
+          {
+            "function": "Voting.addCandidate",
+            "sites": 4
+          },
+          {
+            "function": "Voting.registerVoter",
+            "sites": 2
+          },
+          {
+            "function": "Voting.registerMany",
+            "sites": 4
+          },
+          {
+            "function": "Voting._register",
+            "sites": 4
+          },
+          {
+            "function": "Voting.openVoting",
+            "sites": 3
+          },
+          {
+            "function": "Voting.vote",
+            "sites": 4
+          },
+          {
+            "function": "Voting.closeVoting",
+            "sites": 1
+          },
+          {
+            "function": "Voting._leader",
+            "sites": 4
+          },
+          {
+            "function": "Voting.winner",
+            "sites": 1
+          },
+          {
+            "function": "Voting.outcome",
+            "sites": 4
+          },
+          {
+            "function": "Voting.turnout",
+            "sites": 2
+          },
+          {
+            "function": "Voting.tallyOf",
+            "sites": 2
+          },
+          {
+            "function": "Voting.candidateName",
+            "sites": 4
+          },
+          {
+            "function": "Voting.hasVoted",
+            "sites": 2
+          },
+          {
+            "function": "Voting.isRegistered",
+            "sites": 1
+          }
+        ],
+        "skipped": []
+      },
+      {
+        "name": "rename",
+        "status": "OK",
+        "summary": "82 identifiers renamed, 0 skipped, 20 public-interface items preserved",
+        "renamed": 82,
+        "skipped": [],
+        "details": [
+          {
+            "kind": "state-var",
+            "from": "names",
+            "to": "a1",
+            "references": 2
+          },
+          {
+            "kind": "state-var",
+            "from": "tallies",
+            "to": "b1",
+            "references": 6
+          },
+          {
+            "kind": "state-var",
+            "from": "registered",
+            "to": "c1",
+            "references": 4
+          },
+          {
+            "kind": "state-var",
+            "from": "voted",
+            "to": "d1",
+            "references": 3
+          },
+          {
+            "kind": "modifier",
+            "from": "onlyOwner",
+            "to": "e1",
+            "references": 5
+          },
+          {
+            "kind": "local",
+            "from": "salt4",
+            "to": "f1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "cur",
+            "to": "g1",
+            "references": 5
+          },
+          {
+            "kind": "param",
+            "from": "name",
+            "to": "h1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "scratch4",
+            "to": "i1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "chk",
+            "to": "j1",
+            "references": 6
+          },
+          {
+            "kind": "local",
+            "from": "aux2",
+            "to": "k1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "id",
+            "to": "l1",
+            "references": 13
+          },
+          {
+            "kind": "local",
+            "from": "mask7",
+            "to": "m1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "tmp7",
+            "to": "n1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "scratch",
+            "to": "o1",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "mask9",
+            "to": "p1",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "voter",
+            "to": "q1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "probe9",
+            "to": "r1",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "aux4",
+            "to": "s1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "cur7",
+            "to": "t1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "cur9",
+            "to": "u1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "buf9",
+            "to": "v1",
+            "references": 0
+          },
+          {
+            "kind": "param",
+            "from": "list",
+            "to": "w1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "acc7",
+            "to": "x1",
+            "references": 17
+          },
+          {
+            "kind": "local",
+            "from": "cur5",
+            "to": "y1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "aux6",
+            "to": "z1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "a2",
+            "references": 3
+          },
+          {
+            "kind": "function",
+            "from": "_register",
+            "to": "b2",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "voter",
+            "to": "c2",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "tmp9",
+            "to": "d2",
+            "references": 13
+          },
+          {
+            "kind": "local",
+            "from": "head9",
+            "to": "e2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "probe1",
+            "to": "f2",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "salt9",
+            "to": "g2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "salt",
+            "to": "h2",
+            "references": 18
+          },
+          {
+            "kind": "local",
+            "from": "tmp1",
+            "to": "i2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "acc",
+            "to": "j2",
+            "references": 1
+          },
+          {
+            "kind": "param",
+            "from": "candidateId",
+            "to": "k2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "scratch5",
+            "to": "l2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "tail3",
+            "to": "m2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "tail",
+            "to": "n2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "delta",
+            "to": "o2",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "delta4",
+            "to": "p2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "mix7",
+            "to": "q2",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "salt6",
+            "to": "r2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "w",
+            "to": "s2",
+            "references": 2
+          },
+          {
+            "kind": "function",
+            "from": "_leader",
+            "to": "t2",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "best",
+            "to": "u2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "top",
+            "to": "v2",
+            "references": 12
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "w2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "cur3",
+            "to": "x2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "head",
+            "to": "y2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "v",
+            "to": "z2",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "mask",
+            "to": "a3",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "head3",
+            "to": "b3",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "cur2",
+            "to": "c3",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "probe8",
+            "to": "d3",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "top",
+            "to": "e3",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "tied",
+            "to": "f3",
+            "references": 8
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "g3",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "scratch1",
+            "to": "h3",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "mix",
+            "to": "i3",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "acc3",
+            "to": "j3",
+            "references": 6
+          },
+          {
+            "kind": "local",
+            "from": "acc1",
+            "to": "k3",
+            "references": 5
+          },
+          {
+            "kind": "local",
+            "from": "delta8",
+            "to": "l3",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "delta7",
+            "to": "m3",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "mask6",
+            "to": "n3",
+            "references": 1
+          },
+          {
+            "kind": "param",
+            "from": "id",
+            "to": "o3",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "buf3",
+            "to": "p3",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "tail4",
+            "to": "q3",
+            "references": 8
+          },
+          {
+            "kind": "param",
+            "from": "id",
+            "to": "r3",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "probe7",
+            "to": "s3",
+            "references": 13
+          },
+          {
+            "kind": "local",
+            "from": "aux",
+            "to": "t3",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "tmp",
+            "to": "u3",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "tail9",
+            "to": "v3",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "probe",
+            "to": "w3",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "buf8",
+            "to": "x3",
+            "references": 1
+          },
+          {
+            "kind": "param",
+            "from": "who",
+            "to": "y3",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "buf",
+            "to": "z3",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "tmp4",
+            "to": "a4",
+            "references": 4
+          },
+          {
+            "kind": "param",
+            "from": "who",
+            "to": "b4",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "aux5",
+            "to": "c4",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "salt3",
+            "to": "d4",
+            "references": 1
+          }
+        ]
+      }
+    ],
+    "abi": "compatible",
+    "timeMs": 2174
+  }
+}

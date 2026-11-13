@@ -1,0 +1,182 @@
+{
+  "ms": 271.989042,
+  "rolledBack": 0,
+  "flattened": 0,
+  "skipped": 0,
+  "report": {
+    "steps": [
+      {
+        "name": "strip-comments",
+        "status": "OK",
+        "summary": "comments removed"
+      },
+      {
+        "name": "rename",
+        "status": "OK",
+        "summary": "26 identifiers renamed, 0 skipped, 20 public-interface items preserved",
+        "renamed": 26,
+        "skipped": [],
+        "details": [
+          {
+            "kind": "state-var",
+            "from": "names",
+            "to": "a1",
+            "references": 2
+          },
+          {
+            "kind": "state-var",
+            "from": "tallies",
+            "to": "b1",
+            "references": 6
+          },
+          {
+            "kind": "state-var",
+            "from": "registered",
+            "to": "c1",
+            "references": 4
+          },
+          {
+            "kind": "state-var",
+            "from": "voted",
+            "to": "d1",
+            "references": 3
+          },
+          {
+            "kind": "modifier",
+            "from": "onlyOwner",
+            "to": "e1",
+            "references": 5
+          },
+          {
+            "kind": "param",
+            "from": "name",
+            "to": "f1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "id",
+            "to": "g1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "voter",
+            "to": "h1",
+            "references": 1
+          },
+          {
+            "kind": "param",
+            "from": "list",
+            "to": "i1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "j1",
+            "references": 3
+          },
+          {
+            "kind": "function",
+            "from": "_register",
+            "to": "k1",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "voter",
+            "to": "l1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "candidateId",
+            "to": "m1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "w",
+            "to": "n1",
+            "references": 2
+          },
+          {
+            "kind": "function",
+            "from": "_leader",
+            "to": "o1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "best",
+            "to": "p1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "top",
+            "to": "q1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "r1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "v",
+            "to": "s1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "top",
+            "to": "t1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "tied",
+            "to": "u1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "i",
+            "to": "v1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "id",
+            "to": "w1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "id",
+            "to": "x1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "who",
+            "to": "y1",
+            "references": 1
+          },
+          {
+            "kind": "param",
+            "from": "who",
+            "to": "z1",
+            "references": 1
+          }
+        ]
+      }
+    ],
+    "abi": "compatible",
+    "timeMs": 272
+  }
+}

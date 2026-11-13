@@ -1,0 +1,2312 @@
+[
+  {
+    "contract": "SimpleBank",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 661968,
+    "sequence": 369680,
+    "fn": {
+      "deposit": 59011,
+      "quoteFee": 22163.666666666668,
+      "withdraw": 53242,
+      "balanceOf": 24261,
+      "bankBalance": 23541,
+      "collectFees": 30881
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 375936,
+    "sequence": 364484,
+    "fn": {
+      "deposit": 58638,
+      "quoteFee": 21718.666666666668,
+      "withdraw": 52045,
+      "balanceOf": 23920,
+      "bankBalance": 23389,
+      "collectFees": 30653
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1092094,
+    "sequence": 390126,
+    "fn": {
+      "deposit": 60769,
+      "quoteFee": 23841.666666666668,
+      "withdraw": 56775,
+      "balanceOf": 24956,
+      "bankBalance": 25463,
+      "collectFees": 33094
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 678893,
+    "sequence": 372944,
+    "fn": {
+      "deposit": 59380,
+      "quoteFee": 22391,
+      "withdraw": 53502.5,
+      "balanceOf": 24207,
+      "bankBalance": 24218,
+      "collectFees": 31581
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1025132,
+    "sequence": 381788,
+    "fn": {
+      "deposit": 60639,
+      "quoteFee": 22755.666666666668,
+      "withdraw": 55315,
+      "balanceOf": 24510,
+      "bankBalance": 25065,
+      "collectFees": 32038
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 605681,
+    "sequence": 369803,
+    "fn": {
+      "deposit": 59344,
+      "quoteFee": 21989.666666666668,
+      "withdraw": 52950,
+      "balanceOf": 24061,
+      "bankBalance": 24036,
+      "collectFees": 31149
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1089876,
+    "sequence": 383303,
+    "fn": {
+      "deposit": 60357,
+      "quoteFee": 22675.333333333332,
+      "withdraw": 56110,
+      "balanceOf": 25494,
+      "bankBalance": 24239,
+      "collectFees": 32610
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 658723,
+    "sequence": 370196,
+    "fn": {
+      "deposit": 59221,
+      "quoteFee": 21877.666666666668,
+      "withdraw": 53299.5,
+      "balanceOf": 24458,
+      "bankBalance": 23717,
+      "collectFees": 31347
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1153524,
+    "sequence": 392785,
+    "fn": {
+      "deposit": 59380,
+      "quoteFee": 25601.666666666668,
+      "withdraw": 56435,
+      "balanceOf": 25915,
+      "bankBalance": 25203,
+      "collectFees": 33232
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 721405,
+    "sequence": 374435,
+    "fn": {
+      "deposit": 58902,
+      "quoteFee": 23126,
+      "withdraw": 53444.5,
+      "balanceOf": 24627,
+      "bankBalance": 24044,
+      "collectFees": 31693
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1023372,
+    "sequence": 383615,
+    "fn": {
+      "deposit": 59948,
+      "quoteFee": 23164,
+      "withdraw": 56079,
+      "balanceOf": 24333,
+      "bankBalance": 23615,
+      "collectFees": 34121
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 606501,
+    "sequence": 370434,
+    "fn": {
+      "deposit": 59063,
+      "quoteFee": 22147.666666666668,
+      "withdraw": 53275,
+      "balanceOf": 23920,
+      "bankBalance": 23482,
+      "collectFees": 31913
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1203207,
+    "sequence": 403853,
+    "fn": {
+      "deposit": 62788,
+      "quoteFee": 25349.333333333332,
+      "withdraw": 59101.5,
+      "balanceOf": 25436,
+      "bankBalance": 24962,
+      "collectFees": 33628
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 787170,
+    "sequence": 379877,
+    "fn": {
+      "deposit": 60199,
+      "quoteFee": 23258,
+      "withdraw": 54765,
+      "balanceOf": 24420,
+      "bankBalance": 23975,
+      "collectFees": 31780
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1246197,
+    "sequence": 403491,
+    "fn": {
+      "deposit": 61752,
+      "quoteFee": 25373.333333333332,
+      "withdraw": 58937,
+      "balanceOf": 26265,
+      "bankBalance": 25848,
+      "collectFees": 33880
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 801789,
+    "sequence": 379985,
+    "fn": {
+      "deposit": 59812,
+      "quoteFee": 23284.666666666668,
+      "withdraw": 54792,
+      "balanceOf": 24720,
+      "bankBalance": 24355,
+      "collectFees": 31848
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1093503,
+    "sequence": 387690,
+    "fn": {
+      "deposit": 60809,
+      "quoteFee": 23918.666666666668,
+      "withdraw": 56607,
+      "balanceOf": 24355,
+      "bankBalance": 24736,
+      "collectFees": 32011
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 702786,
+    "sequence": 373503,
+    "fn": {
+      "deposit": 59441,
+      "quoteFee": 22688.333333333332,
+      "withdraw": 53805.5,
+      "balanceOf": 23920,
+      "bankBalance": 23942,
+      "collectFees": 31083
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1138826,
+    "sequence": 390064,
+    "fn": {
+      "deposit": 60742,
+      "quoteFee": 24042.333333333332,
+      "withdraw": 58372.5,
+      "balanceOf": 24432,
+      "bankBalance": 24069,
+      "collectFees": 31207
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 696276,
+    "sequence": 374235,
+    "fn": {
+      "deposit": 59437,
+      "quoteFee": 22713.333333333332,
+      "withdraw": 54366,
+      "balanceOf": 24081,
+      "bankBalance": 23608,
+      "collectFees": 30800
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1165946,
+    "sequence": 401399,
+    "fn": {
+      "deposit": 63069,
+      "quoteFee": 26204,
+      "withdraw": 57961.5,
+      "balanceOf": 24371,
+      "bankBalance": 23696,
+      "collectFees": 32659
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 750955,
+    "sequence": 379090,
+    "fn": {
+      "deposit": 60259,
+      "quoteFee": 23670.666666666668,
+      "withdraw": 54397,
+      "balanceOf": 24017,
+      "bankBalance": 23389,
+      "collectFees": 31360
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1207116,
+    "sequence": 403973,
+    "fn": {
+      "deposit": 62794,
+      "quoteFee": 25369.333333333332,
+      "withdraw": 59125.5,
+      "balanceOf": 25436,
+      "bankBalance": 24962,
+      "collectFees": 33628
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 791067,
+    "sequence": 379998,
+    "fn": {
+      "deposit": 60205,
+      "quoteFee": 23278.333333333332,
+      "withdraw": 54789,
+      "balanceOf": 24420,
+      "bankBalance": 23975,
+      "collectFees": 31780
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1250027,
+    "sequence": 403611,
+    "fn": {
+      "deposit": 61758,
+      "quoteFee": 25393.333333333332,
+      "withdraw": 58961,
+      "balanceOf": 26265,
+      "bankBalance": 25848,
+      "collectFees": 33880
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 804387,
+    "sequence": 380006,
+    "fn": {
+      "deposit": 59810,
+      "quoteFee": 23288.666666666668,
+      "withdraw": 54798.5,
+      "balanceOf": 24720,
+      "bankBalance": 24355,
+      "collectFees": 31848
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1097385,
+    "sequence": 387810,
+    "fn": {
+      "deposit": 60815,
+      "quoteFee": 23938.666666666668,
+      "withdraw": 56631,
+      "balanceOf": 24355,
+      "bankBalance": 24736,
+      "collectFees": 32011
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 706532,
+    "sequence": 373626,
+    "fn": {
+      "deposit": 59448,
+      "quoteFee": 22708.666666666668,
+      "withdraw": 53829.5,
+      "balanceOf": 23920,
+      "bankBalance": 23942,
+      "collectFees": 31083
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1142702,
+    "sequence": 390184,
+    "fn": {
+      "deposit": 60748,
+      "quoteFee": 24062.333333333332,
+      "withdraw": 58396.5,
+      "balanceOf": 24432,
+      "bankBalance": 24069,
+      "collectFees": 31207
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 695196,
+    "sequence": 374198,
+    "fn": {
+      "deposit": 59420,
+      "quoteFee": 22711.666666666668,
+      "withdraw": 54367,
+      "balanceOf": 24081,
+      "bankBalance": 23608,
+      "collectFees": 30800
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1170070,
+    "sequence": 401519,
+    "fn": {
+      "deposit": 63075,
+      "quoteFee": 26224,
+      "withdraw": 57985.5,
+      "balanceOf": 24371,
+      "bankBalance": 23696,
+      "collectFees": 32659
+    }
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 755077,
+    "sequence": 379214,
+    "fn": {
+      "deposit": 60266,
+      "quoteFee": 23691,
+      "withdraw": 54421.5,
+      "balanceOf": 24017,
+      "bankBalance": 23389,
+      "collectFees": 31360
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1248317,
+    "sequence": 911906,
+    "fn": {
+      "addCandidate": 59105,
+      "registerVoter": 70317,
+      "registerMany": 103692,
+      "openVoting": 30404,
+      "vote": 79818,
+      "closeVoting": 38080,
+      "winner": 32982,
+      "outcome": 36972,
+      "turnout": 26257,
+      "tallyOf": 26150,
+      "candidateName": 26117,
+      "hasVoted": 24348
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 694256,
+    "sequence": 902575,
+    "fn": {
+      "addCandidate": 58509,
+      "registerVoter": 69879,
+      "registerMany": 102471,
+      "openVoting": 30060,
+      "vote": 79198,
+      "closeVoting": 37278,
+      "winner": 32690,
+      "outcome": 36406,
+      "turnout": 25863,
+      "tallyOf": 25832,
+      "candidateName": 25799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2226758,
+    "sequence": 967075,
+    "fn": {
+      "addCandidate": 61913,
+      "registerVoter": 73371,
+      "registerMany": 110892,
+      "openVoting": 32154,
+      "vote": 82512,
+      "closeVoting": 45314,
+      "winner": 39650,
+      "outcome": 42858,
+      "turnout": 26990,
+      "tallyOf": 27251,
+      "candidateName": 27879,
+      "hasVoted": 24929
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1467175,
+    "sequence": 926631,
+    "fn": {
+      "addCandidate": 59723,
+      "registerVoter": 71205,
+      "registerMany": 105612,
+      "openVoting": 30940,
+      "vote": 80351,
+      "closeVoting": 40603,
+      "winner": 35584,
+      "outcome": 38915,
+      "turnout": 26199,
+      "tallyOf": 26253,
+      "candidateName": 26511,
+      "hasVoted": 24236
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1990013,
+    "sequence": 947864,
+    "fn": {
+      "addCandidate": 60972,
+      "registerVoter": 75066,
+      "registerMany": 110436,
+      "openVoting": 31497,
+      "vote": 81278,
+      "closeVoting": 40848,
+      "winner": 36606,
+      "outcome": 39380,
+      "turnout": 26978,
+      "tallyOf": 27392,
+      "candidateName": 27224,
+      "hasVoted": 24409
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1231788,
+    "sequence": 918842,
+    "fn": {
+      "addCandidate": 59404,
+      "registerVoter": 71816,
+      "registerMany": 105338,
+      "openVoting": 30451,
+      "vote": 79881,
+      "closeVoting": 38569,
+      "winner": 34378,
+      "outcome": 37605,
+      "turnout": 26220,
+      "tallyOf": 26430,
+      "candidateName": 26264,
+      "hasVoted": 24035
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1867630,
+    "sequence": 950083,
+    "fn": {
+      "addCandidate": 59376,
+      "registerVoter": 74377,
+      "registerMany": 111190,
+      "openVoting": 32315,
+      "vote": 81049,
+      "closeVoting": 42981,
+      "winner": 37414,
+      "outcome": 42948,
+      "turnout": 27168,
+      "tallyOf": 27715,
+      "candidateName": 26194,
+      "hasVoted": 25457
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1103799,
+    "sequence": 919248,
+    "fn": {
+      "addCandidate": 58734,
+      "registerVoter": 71495,
+      "registerMany": 105405,
+      "openVoting": 30828,
+      "vote": 79759,
+      "closeVoting": 39525,
+      "winner": 34684,
+      "outcome": 39152,
+      "turnout": 26211,
+      "tallyOf": 26450,
+      "candidateName": 25824,
+      "hasVoted": 24436
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 2099228,
+    "sequence": 956933,
+    "fn": {
+      "addCandidate": 59925,
+      "registerVoter": 73325,
+      "registerMany": 112404,
+      "openVoting": 32796,
+      "vote": 80569,
+      "closeVoting": 45335,
+      "winner": 40076,
+      "outcome": 43835,
+      "turnout": 26900,
+      "tallyOf": 27633,
+      "candidateName": 27049,
+      "hasVoted": 25529
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1329952,
+    "sequence": 922418,
+    "fn": {
+      "addCandidate": 58931,
+      "registerVoter": 71196,
+      "registerMany": 106243,
+      "openVoting": 31088,
+      "vote": 79527,
+      "closeVoting": 40465,
+      "winner": 35826,
+      "outcome": 39368,
+      "turnout": 26118,
+      "tallyOf": 26494,
+      "candidateName": 26246,
+      "hasVoted": 24473
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 2072351,
+    "sequence": 950128,
+    "fn": {
+      "addCandidate": 61496,
+      "registerVoter": 73587,
+      "registerMany": 110318,
+      "openVoting": 30977,
+      "vote": 80940,
+      "closeVoting": 41702,
+      "winner": 34700,
+      "outcome": 40506,
+      "turnout": 30320,
+      "tallyOf": 28345,
+      "candidateName": 26408,
+      "hasVoted": 25017
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1302765,
+    "sequence": 919354,
+    "fn": {
+      "addCandidate": 59541,
+      "registerVoter": 71200,
+      "registerMany": 105167,
+      "openVoting": 30331,
+      "vote": 79672,
+      "closeVoting": 39088,
+      "winner": 33639,
+      "outcome": 38075,
+      "turnout": 27557,
+      "tallyOf": 26784,
+      "candidateName": 25924,
+      "hasVoted": 24278
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2685919,
+    "sequence": 982909,
+    "fn": {
+      "addCandidate": 61076,
+      "registerVoter": 72482,
+      "registerMany": 119188,
+      "openVoting": 31028,
+      "vote": 82968,
+      "closeVoting": 44860,
+      "winner": 39163,
+      "outcome": 49400,
+      "turnout": 29072,
+      "tallyOf": 29747,
+      "candidateName": 28023,
+      "hasVoted": 24846
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1772283,
+    "sequence": 942203,
+    "fn": {
+      "addCandidate": 59597,
+      "registerVoter": 70823,
+      "registerMany": 110118,
+      "openVoting": 30516,
+      "vote": 81064,
+      "closeVoting": 41069,
+      "winner": 36208,
+      "outcome": 45188,
+      "turnout": 26991,
+      "tallyOf": 27394,
+      "candidateName": 26677,
+      "hasVoted": 24172
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 2653594,
+    "sequence": 974114,
+    "fn": {
+      "addCandidate": 62103,
+      "registerVoter": 70846,
+      "registerMany": 108131,
+      "openVoting": 35255,
+      "vote": 82789,
+      "closeVoting": 43350,
+      "winner": 39734,
+      "outcome": 52512,
+      "turnout": 27205,
+      "tallyOf": 26583,
+      "candidateName": 28597,
+      "hasVoted": 24436
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1734076,
+    "sequence": 938090,
+    "fn": {
+      "addCandidate": 59902,
+      "registerVoter": 70153,
+      "registerMany": 104954,
+      "openVoting": 32238,
+      "vote": 80874,
+      "closeVoting": 40876,
+      "winner": 36773,
+      "outcome": 46634,
+      "turnout": 26348,
+      "tallyOf": 26142,
+      "candidateName": 26792,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 2520997,
+    "sequence": 964353,
+    "fn": {
+      "addCandidate": 60003,
+      "registerVoter": 72238,
+      "registerMany": 109387,
+      "openVoting": 30846,
+      "vote": 82157,
+      "closeVoting": 47318,
+      "winner": 40223,
+      "outcome": 48747,
+      "turnout": 27356,
+      "tallyOf": 26824,
+      "candidateName": 27292,
+      "hasVoted": 25485
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1561144,
+    "sequence": 934367,
+    "fn": {
+      "addCandidate": 59090,
+      "registerVoter": 70840,
+      "registerMany": 105567,
+      "openVoting": 30292,
+      "vote": 80607,
+      "closeVoting": 42579,
+      "winner": 37200,
+      "outcome": 44808,
+      "turnout": 26303,
+      "tallyOf": 26305,
+      "candidateName": 26342,
+      "hasVoted": 24433
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 2627327,
+    "sequence": 1030838,
+    "fn": {
+      "addCandidate": 61406,
+      "registerVoter": 72566,
+      "registerMany": 111826,
+      "openVoting": 32814,
+      "vote": 81251,
+      "closeVoting": 64012,
+      "winner": 61075,
+      "outcome": 68373,
+      "turnout": 28417,
+      "tallyOf": 28364,
+      "candidateName": 28625,
+      "hasVoted": 25544
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1743382,
+    "sequence": 959946,
+    "fn": {
+      "addCandidate": 59859,
+      "registerVoter": 71031,
+      "registerMany": 106552,
+      "openVoting": 31166,
+      "vote": 80316,
+      "closeVoting": 48681,
+      "winner": 44705,
+      "outcome": 51935,
+      "turnout": 26823,
+      "tallyOf": 26749,
+      "candidateName": 26940,
+      "hasVoted": 24523
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 2742481,
+    "sequence": 984911,
+    "fn": {
+      "addCandidate": 62286,
+      "registerVoter": 74084,
+      "registerMany": 113342,
+      "openVoting": 32100,
+      "vote": 82018,
+      "closeVoting": 47983,
+      "winner": 40863,
+      "outcome": 52069,
+      "turnout": 28780,
+      "tallyOf": 26589,
+      "candidateName": 28723,
+      "hasVoted": 25448
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1798360,
+    "sequence": 941251,
+    "fn": {
+      "addCandidate": 60099,
+      "registerVoter": 71545,
+      "registerMany": 107125,
+      "openVoting": 30903,
+      "vote": 80560,
+      "closeVoting": 42354,
+      "winner": 36804,
+      "outcome": 45700,
+      "turnout": 26895,
+      "tallyOf": 26156,
+      "candidateName": 26805,
+      "hasVoted": 24427
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2714025,
+    "sequence": 983617,
+    "fn": {
+      "addCandidate": 61094,
+      "registerVoter": 72494,
+      "registerMany": 119278,
+      "openVoting": 31040,
+      "vote": 82998,
+      "closeVoting": 44962,
+      "winner": 39259,
+      "outcome": 49604,
+      "turnout": 29078,
+      "tallyOf": 29753,
+      "candidateName": 28029,
+      "hasVoted": 24846
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1786761,
+    "sequence": 942442,
+    "fn": {
+      "addCandidate": 59602,
+      "registerVoter": 70831,
+      "registerMany": 110193,
+      "openVoting": 30528,
+      "vote": 81092,
+      "closeVoting": 41061,
+      "winner": 36205,
+      "outcome": 45214,
+      "turnout": 26992,
+      "tallyOf": 27389,
+      "candidateName": 26683,
+      "hasVoted": 24172
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 2681256,
+    "sequence": 974822,
+    "fn": {
+      "addCandidate": 62121,
+      "registerVoter": 70858,
+      "registerMany": 108221,
+      "openVoting": 35267,
+      "vote": 82819,
+      "closeVoting": 43452,
+      "winner": 39830,
+      "outcome": 52716,
+      "turnout": 27211,
+      "tallyOf": 26589,
+      "candidateName": 28603,
+      "hasVoted": 24436
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1737119,
+    "sequence": 938192,
+    "fn": {
+      "addCandidate": 59905,
+      "registerVoter": 70160,
+      "registerMany": 104977,
+      "openVoting": 32250,
+      "vote": 80861,
+      "closeVoting": 40906,
+      "winner": 36789,
+      "outcome": 46672,
+      "turnout": 26354,
+      "tallyOf": 26148,
+      "candidateName": 26799,
+      "hasVoted": 23978
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 2549535,
+    "sequence": 965061,
+    "fn": {
+      "addCandidate": 60021,
+      "registerVoter": 72250,
+      "registerMany": 109477,
+      "openVoting": 30858,
+      "vote": 82187,
+      "closeVoting": 47420,
+      "winner": 40319,
+      "outcome": 48951,
+      "turnout": 27362,
+      "tallyOf": 26830,
+      "candidateName": 27298,
+      "hasVoted": 25485
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1568713,
+    "sequence": 934689,
+    "fn": {
+      "addCandidate": 59080,
+      "registerVoter": 70854,
+      "registerMany": 105551,
+      "openVoting": 30304,
+      "vote": 80617,
+      "closeVoting": 42682,
+      "winner": 37295,
+      "outcome": 44901,
+      "turnout": 26309,
+      "tallyOf": 26309,
+      "candidateName": 26343,
+      "hasVoted": 24433
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 2655457,
+    "sequence": 1031546,
+    "fn": {
+      "addCandidate": 61424,
+      "registerVoter": 72578,
+      "registerMany": 111916,
+      "openVoting": 32826,
+      "vote": 81281,
+      "closeVoting": 64114,
+      "winner": 61171,
+      "outcome": 68577,
+      "turnout": 28423,
+      "tallyOf": 28370,
+      "candidateName": 28631,
+      "hasVoted": 25544
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1758150,
+    "sequence": 960412,
+    "fn": {
+      "addCandidate": 59844,
+      "registerVoter": 71044,
+      "registerMany": 106573,
+      "openVoting": 31178,
+      "vote": 80332,
+      "closeVoting": 48758,
+      "winner": 44804,
+      "outcome": 52142,
+      "turnout": 26829,
+      "tallyOf": 26755,
+      "candidateName": 26946,
+      "hasVoted": 24523
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 2771043,
+    "sequence": 985619,
+    "fn": {
+      "addCandidate": 62304,
+      "registerVoter": 74096,
+      "registerMany": 113432,
+      "openVoting": 32112,
+      "vote": 82048,
+      "closeVoting": 48085,
+      "winner": 40959,
+      "outcome": 52273,
+      "turnout": 28786,
+      "tallyOf": 26595,
+      "candidateName": 28729,
+      "hasVoted": 25448
+    }
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1797928,
+    "sequence": 941214,
+    "fn": {
+      "addCandidate": 60118,
+      "registerVoter": 71558,
+      "registerMany": 107113,
+      "openVoting": 30915,
+      "vote": 80544,
+      "closeVoting": 42351,
+      "winner": 36792,
+      "outcome": 45670,
+      "turnout": 26901,
+      "tallyOf": 26151,
+      "candidateName": 26806,
+      "hasVoted": 24427
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V0",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1461863,
+    "sequence": 344395,
+    "fn": {
+      "assign": 71267,
+      "fund": 54713,
+      "confirmDelivery": 30003,
+      "quoteFee": 22439,
+      "release": 80951,
+      "withdraw": 30169,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 750399,
+    "sequence": 340991,
+    "fn": {
+      "assign": 70836,
+      "fund": 54339,
+      "confirmDelivery": 29773,
+      "quoteFee": 21863,
+      "release": 79843,
+      "withdraw": 29973,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2009219,
+    "sequence": 356394,
+    "fn": {
+      "assign": 76719,
+      "fund": 56345,
+      "confirmDelivery": 30119,
+      "quoteFee": 22477,
+      "release": 82984,
+      "withdraw": 31533,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1185505,
+    "sequence": 346015,
+    "fn": {
+      "assign": 73080,
+      "fund": 55075,
+      "confirmDelivery": 29808,
+      "quoteFee": 21897,
+      "release": 80754,
+      "withdraw": 30505,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 2023635,
+    "sequence": 357406,
+    "fn": {
+      "assign": 72880,
+      "fund": 56743,
+      "confirmDelivery": 30390,
+      "quoteFee": 22461,
+      "release": 82758,
+      "withdraw": 33745,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1180416,
+    "sequence": 346456,
+    "fn": {
+      "assign": 71568,
+      "fund": 55246,
+      "confirmDelivery": 29966,
+      "quoteFee": 21877,
+      "release": 80598,
+      "withdraw": 31405,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 1992340,
+    "sequence": 353943,
+    "fn": {
+      "assign": 72152,
+      "fund": 55522,
+      "confirmDelivery": 31818,
+      "quoteFee": 23524,
+      "release": 82431,
+      "withdraw": 31906,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1098752,
+    "sequence": 345255,
+    "fn": {
+      "assign": 71276,
+      "fund": 54776,
+      "confirmDelivery": 30515,
+      "quoteFee": 22286,
+      "release": 80469,
+      "withdraw": 30771,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 1984824,
+    "sequence": 354385,
+    "fn": {
+      "assign": 74095,
+      "fund": 55083,
+      "confirmDelivery": 30784,
+      "quoteFee": 22665,
+      "release": 84088,
+      "withdraw": 31493,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1140915,
+    "sequence": 345222,
+    "fn": {
+      "assign": 72045,
+      "fund": 54578,
+      "confirmDelivery": 30162,
+      "quoteFee": 21945,
+      "release": 81101,
+      "withdraw": 30500,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 1966890,
+    "sequence": 358641,
+    "fn": {
+      "assign": 72345,
+      "fund": 56632,
+      "confirmDelivery": 30086,
+      "quoteFee": 24500,
+      "release": 83902,
+      "withdraw": 33246,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1113181,
+    "sequence": 346810,
+    "fn": {
+      "assign": 71334,
+      "fund": 55118,
+      "confirmDelivery": 29821,
+      "quoteFee": 22661,
+      "release": 81083,
+      "withdraw": 31201,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2228738,
+    "sequence": 353565,
+    "fn": {
+      "assign": 73960,
+      "fund": 56091,
+      "confirmDelivery": 30060,
+      "quoteFee": 23847,
+      "release": 83599,
+      "withdraw": 30662,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1314524,
+    "sequence": 346722,
+    "fn": {
+      "assign": 72104,
+      "fund": 54940,
+      "confirmDelivery": 29794,
+      "quoteFee": 22926,
+      "release": 81859,
+      "withdraw": 30354,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 2270843,
+    "sequence": 353673,
+    "fn": {
+      "assign": 71739,
+      "fund": 56434,
+      "confirmDelivery": 30998,
+      "quoteFee": 23536,
+      "release": 84342,
+      "withdraw": 30970,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1334336,
+    "sequence": 346223,
+    "fn": {
+      "assign": 71107,
+      "fund": 55141,
+      "confirmDelivery": 30187,
+      "quoteFee": 22701,
+      "release": 81904,
+      "withdraw": 30396,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 2339831,
+    "sequence": 361321,
+    "fn": {
+      "assign": 73163,
+      "fund": 55234,
+      "confirmDelivery": 30512,
+      "quoteFee": 28429,
+      "release": 88437,
+      "withdraw": 30431,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1416371,
+    "sequence": 349978,
+    "fn": {
+      "assign": 71795,
+      "fund": 54664,
+      "confirmDelivery": 30013,
+      "quoteFee": 24878,
+      "release": 83933,
+      "withdraw": 30152,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 2359657,
+    "sequence": 374076,
+    "fn": {
+      "assign": 74989,
+      "fund": 57551,
+      "confirmDelivery": 30583,
+      "quoteFee": 29779,
+      "release": 92266,
+      "withdraw": 32112,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1393584,
+    "sequence": 354642,
+    "fn": {
+      "assign": 72409,
+      "fund": 55545,
+      "confirmDelivery": 30015,
+      "quoteFee": 25342,
+      "release": 85384,
+      "withdraw": 30778,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 2292684,
+    "sequence": 357863,
+    "fn": {
+      "assign": 74108,
+      "fund": 57110,
+      "confirmDelivery": 31181,
+      "quoteFee": 24339,
+      "release": 84297,
+      "withdraw": 31072,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1395984,
+    "sequence": 348235,
+    "fn": {
+      "assign": 72143,
+      "fund": 55589,
+      "confirmDelivery": 30255,
+      "quoteFee": 23089,
+      "release": 81890,
+      "withdraw": 30439,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "off",
+    "deploy": 2251673,
+    "sequence": 353685,
+    "fn": {
+      "assign": 73972,
+      "fund": 56103,
+      "confirmDelivery": 30060,
+      "quoteFee": 23877,
+      "release": 83653,
+      "withdraw": 30668,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 1337,
+    "opt": "on",
+    "deploy": 1319057,
+    "sequence": 346763,
+    "fn": {
+      "assign": 72116,
+      "fund": 54952,
+      "confirmDelivery": 29794,
+      "quoteFee": 22928,
+      "release": 81862,
+      "withdraw": 30360,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "off",
+    "deploy": 2293095,
+    "sequence": 353793,
+    "fn": {
+      "assign": 71751,
+      "fund": 56446,
+      "confirmDelivery": 30998,
+      "quoteFee": 23566,
+      "release": 84396,
+      "withdraw": 30976,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 101,
+    "opt": "on",
+    "deploy": 1345814,
+    "sequence": 346308,
+    "fn": {
+      "assign": 71109,
+      "fund": 55149,
+      "confirmDelivery": 30187,
+      "quoteFee": 22732,
+      "release": 81936,
+      "withdraw": 30402,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "off",
+    "deploy": 2362970,
+    "sequence": 361441,
+    "fn": {
+      "assign": 73175,
+      "fund": 55246,
+      "confirmDelivery": 30512,
+      "quoteFee": 28459,
+      "release": 88491,
+      "withdraw": 30437,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 202,
+    "opt": "on",
+    "deploy": 1427386,
+    "sequence": 350012,
+    "fn": {
+      "assign": 71794,
+      "fund": 54671,
+      "confirmDelivery": 30013,
+      "quoteFee": 24877,
+      "release": 83960,
+      "withdraw": 30153,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "off",
+    "deploy": 2382137,
+    "sequence": 374196,
+    "fn": {
+      "assign": 75001,
+      "fund": 57563,
+      "confirmDelivery": 30583,
+      "quoteFee": 29809,
+      "release": 92320,
+      "withdraw": 32118,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 303,
+    "opt": "on",
+    "deploy": 1411097,
+    "sequence": 354744,
+    "fn": {
+      "assign": 72416,
+      "fund": 55558,
+      "confirmDelivery": 30015,
+      "quoteFee": 25374,
+      "release": 85422,
+      "withdraw": 30784,
+      "codeSize": 24391
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "off",
+    "deploy": 2315406,
+    "sequence": 357983,
+    "fn": {
+      "assign": 74120,
+      "fund": 57122,
+      "confirmDelivery": 31181,
+      "quoteFee": 24369,
+      "release": 84351,
+      "withdraw": 31078,
+      "codeSize": 24684
+    }
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 404,
+    "opt": "on",
+    "deploy": 1406735,
+    "sequence": 348279,
+    "fn": {
+      "assign": 72151,
+      "fund": 55601,
+      "confirmDelivery": 30255,
+      "quoteFee": 23096,
+      "release": 81895,
+      "withdraw": 30445,
+      "codeSize": 24391
+    }
+  }
+]

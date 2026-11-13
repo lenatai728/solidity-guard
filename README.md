@@ -48,3 +48,28 @@ npm run variants
 npx hardhat test --no-compile --grep "Voting and Escrow"
 npm test
 ```
+
+# BATCH 5a (Evaluation of potency, stealth, cost and efficiency)
+## 1. Setup python virtual environment
+```
+python3 -m venv .venv
+```
+## 2. Get into python virtual environment
+```
+source .venv/bin/activate
+```
+## 3. Download required modules
+```
+pip install -r requirements.txt
+```
+## 4. Run experiment (set with 5 seeds) 
+```
+EVAL_SEEDS=5 npm run eval:generate
+npm run eval:metrics
+npm run eval:gas
+```
+## 5. Generate results
+```
+npm run eval:aggregate
+npm run eval:plot
+```

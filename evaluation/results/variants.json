@@ -1,0 +1,632 @@
+[
+  {
+    "contract": "SimpleBank",
+    "variant": "V0",
+    "seed": 1337,
+    "base": "SimpleBank.V0.s1337",
+    "ms": 0,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 1337,
+    "base": "SimpleBank.V1.s1337",
+    "ms": 297.744416,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 101,
+    "base": "SimpleBank.V1.s101",
+    "ms": 174.993666,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 202,
+    "base": "SimpleBank.V1.s202",
+    "ms": 173.565375,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 303,
+    "base": "SimpleBank.V1.s303",
+    "ms": 170.804417,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V1",
+    "seed": 404,
+    "base": "SimpleBank.V1.s404",
+    "ms": 165.592917,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 1337,
+    "base": "SimpleBank.V2.s1337",
+    "ms": 1213.559584,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 101,
+    "base": "SimpleBank.V2.s101",
+    "ms": 1099.491375,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 202,
+    "base": "SimpleBank.V2.s202",
+    "ms": 1198.030792,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 303,
+    "base": "SimpleBank.V2.s303",
+    "ms": 1244.874333,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V2",
+    "seed": 404,
+    "base": "SimpleBank.V2.s404",
+    "ms": 1052.7585,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 1337,
+    "base": "SimpleBank.V3.s1337",
+    "ms": 1624.561167,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 101,
+    "base": "SimpleBank.V3.s101",
+    "ms": 1807.443625,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 202,
+    "base": "SimpleBank.V3.s202",
+    "ms": 1507.448708,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 303,
+    "base": "SimpleBank.V3.s303",
+    "ms": 1550.103958,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3",
+    "seed": 404,
+    "base": "SimpleBank.V3.s404",
+    "ms": 1671.05175,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 1337,
+    "base": "SimpleBank.V3x.s1337",
+    "ms": 1688.216833,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 101,
+    "base": "SimpleBank.V3x.s101",
+    "ms": 1981.784875,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 202,
+    "base": "SimpleBank.V3x.s202",
+    "ms": 1617.915708,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 303,
+    "base": "SimpleBank.V3x.s303",
+    "ms": 1596.375292,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "SimpleBank",
+    "variant": "V3x",
+    "seed": 404,
+    "base": "SimpleBank.V3x.s404",
+    "ms": 1640.171959,
+    "rolledBack": 0,
+    "flattened": 2,
+    "skipped": 6
+  },
+  {
+    "contract": "Voting",
+    "variant": "V0",
+    "seed": 1337,
+    "base": "Voting.V0.s1337",
+    "ms": 0,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 1337,
+    "base": "Voting.V1.s1337",
+    "ms": 268.824542,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 101,
+    "base": "Voting.V1.s101",
+    "ms": 347.412958,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 202,
+    "base": "Voting.V1.s202",
+    "ms": 271.989042,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 303,
+    "base": "Voting.V1.s303",
+    "ms": 263.612875,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V1",
+    "seed": 404,
+    "base": "Voting.V1.s404",
+    "ms": 271.911375,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 1337,
+    "base": "Voting.V2.s1337",
+    "ms": 2478.504792,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 101,
+    "base": "Voting.V2.s101",
+    "ms": 2110.2315,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 202,
+    "base": "Voting.V2.s202",
+    "ms": 1918.624375,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 303,
+    "base": "Voting.V2.s303",
+    "ms": 2173.555625,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V2",
+    "seed": 404,
+    "base": "Voting.V2.s404",
+    "ms": 2270.577625,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 1337,
+    "base": "Voting.V3.s1337",
+    "ms": 6323.794209,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 101,
+    "base": "Voting.V3.s101",
+    "ms": 6233.828709,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 202,
+    "base": "Voting.V3.s202",
+    "ms": 5805.823667,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 303,
+    "base": "Voting.V3.s303",
+    "ms": 5875.873667,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3",
+    "seed": 404,
+    "base": "Voting.V3.s404",
+    "ms": 6200.131083,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 1337,
+    "base": "Voting.V3x.s1337",
+    "ms": 6625.156459,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 101,
+    "base": "Voting.V3x.s101",
+    "ms": 6807.084667,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 202,
+    "base": "Voting.V3x.s202",
+    "ms": 6155.877708,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 303,
+    "base": "Voting.V3x.s303",
+    "ms": 6286.021709,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Voting",
+    "variant": "V3x",
+    "seed": 404,
+    "base": "Voting.V3x.s404",
+    "ms": 6693.839667,
+    "rolledBack": 0,
+    "flattened": 13,
+    "skipped": 3
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V0",
+    "seed": 1337,
+    "base": "Escrow.V0.s1337",
+    "ms": 0,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 0
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 1337,
+    "base": "Escrow.V1.s1337",
+    "ms": 266.847917,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 2
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 101,
+    "base": "Escrow.V1.s101",
+    "ms": 259.438583,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 2
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 202,
+    "base": "Escrow.V1.s202",
+    "ms": 265.751458,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 2
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 303,
+    "base": "Escrow.V1.s303",
+    "ms": 262.185417,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 2
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V1",
+    "seed": 404,
+    "base": "Escrow.V1.s404",
+    "ms": 262.225667,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 2
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 1337,
+    "base": "Escrow.V2.s1337",
+    "ms": 1821.086875,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 4
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 101,
+    "base": "Escrow.V2.s101",
+    "ms": 1721.058917,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 4
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 202,
+    "base": "Escrow.V2.s202",
+    "ms": 1702.770167,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 4
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 303,
+    "base": "Escrow.V2.s303",
+    "ms": 1717.471833,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 4
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V2",
+    "seed": 404,
+    "base": "Escrow.V2.s404",
+    "ms": 1617.249583,
+    "rolledBack": 0,
+    "flattened": 0,
+    "skipped": 4
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 1337,
+    "base": "Escrow.V3.s1337",
+    "ms": 3761.613916,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 101,
+    "base": "Escrow.V3.s101",
+    "ms": 4231.530584,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 202,
+    "base": "Escrow.V3.s202",
+    "ms": 3865.548458,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 303,
+    "base": "Escrow.V3.s303",
+    "ms": 4001.220708,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3",
+    "seed": 404,
+    "base": "Escrow.V3.s404",
+    "ms": 3995.044292,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 1337,
+    "base": "Escrow.V3x.s1337",
+    "ms": 4180.637792,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 101,
+    "base": "Escrow.V3x.s101",
+    "ms": 4726.917083,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 202,
+    "base": "Escrow.V3x.s202",
+    "ms": 4299.628125,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 303,
+    "base": "Escrow.V3x.s303",
+    "ms": 4692.249584,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  },
+  {
+    "contract": "Escrow",
+    "variant": "V3x",
+    "seed": 404,
+    "base": "Escrow.V3x.s404",
+    "ms": 4390.802042,
+    "rolledBack": 0,
+    "flattened": 7,
+    "skipped": 7
+  }
+]

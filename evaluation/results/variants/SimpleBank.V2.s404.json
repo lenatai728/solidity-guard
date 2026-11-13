@@ -1,0 +1,365 @@
+{
+  "ms": 1052.7585,
+  "rolledBack": 0,
+  "flattened": 0,
+  "skipped": 0,
+  "report": {
+    "steps": [
+      {
+        "name": "strip-comments",
+        "status": "OK",
+        "summary": "comments removed"
+      },
+      {
+        "name": "insert",
+        "status": "OK",
+        "summary": "16 insertion sites in 8 functions (+20 AST statements)",
+        "insertedStatements": 20,
+        "sites": 16,
+        "modes": {
+          "garbage": 16
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "SimpleBank.constructor",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.deposit",
+            "sites": 3
+          },
+          {
+            "function": "SimpleBank.withdraw",
+            "sites": 2
+          },
+          {
+            "function": "SimpleBank.collectFees",
+            "sites": 3
+          },
+          {
+            "function": "SimpleBank.balanceOf",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.bankBalance",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.quoteFee",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.computeFee",
+            "sites": 4
+          }
+        ],
+        "skipped": []
+      },
+      {
+        "name": "opaque",
+        "status": "OK",
+        "summary": "20 insertion sites in 8 functions (+57 AST statements)",
+        "insertedStatements": 57,
+        "sites": 20,
+        "modes": {
+          "bogus": 14,
+          "wrap": 6
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "SimpleBank.constructor",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.deposit",
+            "sites": 4
+          },
+          {
+            "function": "SimpleBank.withdraw",
+            "sites": 4
+          },
+          {
+            "function": "SimpleBank.collectFees",
+            "sites": 4
+          },
+          {
+            "function": "SimpleBank.balanceOf",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.bankBalance",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.quoteFee",
+            "sites": 1
+          },
+          {
+            "function": "SimpleBank.computeFee",
+            "sites": 4
+          }
+        ],
+        "skipped": []
+      },
+      {
+        "name": "rename",
+        "status": "OK",
+        "summary": "41 identifiers renamed, 0 skipped, 8 public-interface items preserved",
+        "renamed": 41,
+        "skipped": [],
+        "details": [
+          {
+            "kind": "state-var",
+            "from": "balances",
+            "to": "a1",
+            "references": 4
+          },
+          {
+            "kind": "state-var",
+            "from": "totalDeposits",
+            "to": "b1",
+            "references": 3
+          },
+          {
+            "kind": "modifier",
+            "from": "onlyOwner",
+            "to": "c1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "chk7",
+            "to": "d1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "mix7",
+            "to": "e1",
+            "references": 14
+          },
+          {
+            "kind": "local",
+            "from": "head",
+            "to": "f1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "amount",
+            "to": "g1",
+            "references": 8
+          },
+          {
+            "kind": "local",
+            "from": "aux3",
+            "to": "h1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "tail",
+            "to": "i1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "probe4",
+            "to": "j1",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "salt1",
+            "to": "k1",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "amount",
+            "to": "l1",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "available",
+            "to": "m1",
+            "references": 8
+          },
+          {
+            "kind": "local",
+            "from": "scratch6",
+            "to": "n1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "fee",
+            "to": "o1",
+            "references": 6
+          },
+          {
+            "kind": "local",
+            "from": "probe8",
+            "to": "p1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "acc",
+            "to": "q1",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "tail5",
+            "to": "r1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "delta5",
+            "to": "s1",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "payout",
+            "to": "t1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "ok",
+            "to": "u1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "probe3",
+            "to": "v1",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "f",
+            "to": "w1",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "head2",
+            "to": "x1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "cur2",
+            "to": "y1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "salt2",
+            "to": "z1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "ok",
+            "to": "a2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "tmp",
+            "to": "b2",
+            "references": 0
+          },
+          {
+            "kind": "param",
+            "from": "user",
+            "to": "c2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "buf",
+            "to": "d2",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "cur",
+            "to": "e2",
+            "references": 0
+          },
+          {
+            "kind": "param",
+            "from": "amount",
+            "to": "f2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "scratch",
+            "to": "g2",
+            "references": 0
+          },
+          {
+            "kind": "function",
+            "from": "computeFee",
+            "to": "h2",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "amount",
+            "to": "i2",
+            "references": 15
+          },
+          {
+            "kind": "local",
+            "from": "head7",
+            "to": "j2",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "scratch9",
+            "to": "k2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "fee",
+            "to": "l2",
+            "references": 14
+          },
+          {
+            "kind": "local",
+            "from": "tail7",
+            "to": "m2",
+            "references": 7
+          },
+          {
+            "kind": "local",
+            "from": "chk",
+            "to": "n2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "scratch1",
+            "to": "o2",
+            "references": 0
+          }
+        ]
+      }
+    ],
+    "abi": "compatible",
+    "timeMs": 1053
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "ms": 1721.058917,
+  "rolledBack": 0,
+  "flattened": 0,
+  "skipped": 4,
+  "report": {
+    "steps": [
+      {
+        "name": "strip-comments",
+        "status": "OK",
+        "summary": "comments removed"
+      },
+      {
+        "name": "insert",
+        "status": "OK",
+        "summary": "20 insertion sites in 9 functions (+36 AST statements), 1 function(s) skipped",
+        "insertedStatements": 36,
+        "sites": 20,
+        "modes": {
+          "garbage": 20
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "Escrow.constructor",
+            "sites": 1
+          },
+          {
+            "function": "Escrow.assign",
+            "sites": 3
+          },
+          {
+            "function": "Escrow.fund",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.confirmDelivery",
+            "sites": 1
+          },
+          {
+            "function": "Escrow.dispute",
+            "sites": 1
+          },
+          {
+            "function": "Escrow.release",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.refund",
+            "sites": 1
+          },
+          {
+            "function": "Escrow.withdraw",
+            "sites": 3
+          },
+          {
+            "function": "Escrow.quoteFee",
+            "sites": 2
+          }
+        ],
+        "skipped": [
+          {
+            "kind": "function",
+            "name": "Escrow.codeSize",
+            "reason": "contains inline assembly"
+          }
+        ]
+      },
+      {
+        "name": "opaque",
+        "status": "OK",
+        "summary": "31 insertion sites in 9 functions (+103 AST statements), 1 function(s) skipped",
+        "insertedStatements": 103,
+        "sites": 31,
+        "modes": {
+          "bogus": 21,
+          "wrap": 10
+        },
+        "rolledBack": 0,
+        "functions": [
+          {
+            "function": "Escrow.constructor",
+            "sites": 1
+          },
+          {
+            "function": "Escrow.assign",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.fund",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.confirmDelivery",
+            "sites": 3
+          },
+          {
+            "function": "Escrow.dispute",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.release",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.refund",
+            "sites": 3
+          },
+          {
+            "function": "Escrow.withdraw",
+            "sites": 4
+          },
+          {
+            "function": "Escrow.quoteFee",
+            "sites": 4
+          }
+        ],
+        "skipped": [
+          {
+            "kind": "function",
+            "name": "Escrow.codeSize",
+            "reason": "contains inline assembly"
+          }
+        ]
+      },
+      {
+        "name": "rename",
+        "status": "OK",
+        "summary": "52 identifiers renamed, 2 skipped, 15 public-interface items preserved",
+        "renamed": 52,
+        "skipped": [
+          {
+            "name": "account",
+            "kind": "param",
+            "reason": "referenced from inline assembly"
+          },
+          {
+            "name": "size",
+            "kind": "param",
+            "reason": "referenced from inline assembly"
+          }
+        ],
+        "details": [
+          {
+            "kind": "state-var",
+            "from": "MIN_FEE",
+            "to": "a1",
+            "references": 3
+          },
+          {
+            "kind": "modifier",
+            "from": "onlyBuyer",
+            "to": "b1",
+            "references": 3
+          },
+          {
+            "kind": "modifier",
+            "from": "inState",
+            "to": "c1",
+            "references": 3
+          },
+          {
+            "kind": "param",
+            "from": "expected",
+            "to": "d1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "delta6",
+            "to": "e1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "head7",
+            "to": "f1",
+            "references": 2
+          },
+          {
+            "kind": "param",
+            "from": "sellerAddr",
+            "to": "g1",
+            "references": 5
+          },
+          {
+            "kind": "param",
+            "from": "arbiterAddr",
+            "to": "h1",
+            "references": 5
+          },
+          {
+            "kind": "local",
+            "from": "chk1",
+            "to": "i1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "tmp",
+            "to": "j1",
+            "references": 7
+          },
+          {
+            "kind": "local",
+            "from": "head9",
+            "to": "k1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "tmp8",
+            "to": "l1",
+            "references": 6
+          },
+          {
+            "kind": "local",
+            "from": "mask5",
+            "to": "m1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "mask1",
+            "to": "n1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "salt9",
+            "to": "o1",
+            "references": 10
+          },
+          {
+            "kind": "local",
+            "from": "probe4",
+            "to": "p1",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "aux",
+            "to": "q1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "scratch",
+            "to": "r1",
+            "references": 3
+          },
+          {
+            "kind": "local",
+            "from": "salt",
+            "to": "s1",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "mix1",
+            "to": "t1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "tail",
+            "to": "u1",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "buf9",
+            "to": "v1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "aux7",
+            "to": "w1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "head",
+            "to": "x1",
+            "references": 8
+          },
+          {
+            "kind": "local",
+            "from": "aux8",
+            "to": "y1",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "buf1",
+            "to": "z1",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "mask9",
+            "to": "a2",
+            "references": 9
+          },
+          {
+            "kind": "local",
+            "from": "head2",
+            "to": "b2",
+            "references": 4
+          },
+          {
+            "kind": "local",
+            "from": "aux2",
+            "to": "c2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "head5",
+            "to": "d2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "chk5",
+            "to": "e2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "chk",
+            "to": "f2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "acc",
+            "to": "g2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "buf3",
+            "to": "h2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "fee",
+            "to": "i2",
+            "references": 11
+          },
+          {
+            "kind": "local",
+            "from": "buf7",
+            "to": "j2",
+            "references": 5
+          },
+          {
+            "kind": "local",
+            "from": "payout",
+            "to": "k2",
+            "references": 6
+          },
+          {
+            "kind": "local",
+            "from": "tmp4",
+            "to": "l2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "probe",
+            "to": "m2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "head3",
+            "to": "n2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "delta1",
+            "to": "o2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "due",
+            "to": "p2",
+            "references": 12
+          },
+          {
+            "kind": "local",
+            "from": "delta",
+            "to": "q2",
+            "references": 5
+          },
+          {
+            "kind": "local",
+            "from": "buf",
+            "to": "r2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "mix4",
+            "to": "s2",
+            "references": 0
+          },
+          {
+            "kind": "local",
+            "from": "scratch6",
+            "to": "t2",
+            "references": 0
+          },
+          {
+            "kind": "param",
+            "from": "value",
+            "to": "u2",
+            "references": 12
+          },
+          {
+            "kind": "param",
+            "from": "fee",
+            "to": "v2",
+            "references": 14
+          },
+          {
+            "kind": "local",
+            "from": "delta9",
+            "to": "w2",
+            "references": 13
+          },
+          {
+            "kind": "local",
+            "from": "salt6",
+            "to": "x2",
+            "references": 2
+          },
+          {
+            "kind": "local",
+            "from": "scratch2",
+            "to": "y2",
+            "references": 1
+          },
+          {
+            "kind": "local",
+            "from": "buf6",
+            "to": "z2",
+            "references": 0
+          }
+        ]
+      }
+    ],
+    "abi": "compatible",
+    "timeMs": 1721
+  }
+}

@@ -5,7 +5,13 @@
   "scripts": {
     "variants": "node scripts/make-variants.js",
     "test": "hardhat test --no-compile",
-    "obfuscate": "node src/main.js"
+    "obfuscate": "node src/main.js",
+    "eval:generate": "node evaluation/generate.js",
+    "eval:metrics": "node evaluation/metrics.js",
+    "eval:gas": "hardhat run --no-compile evaluation/gas.js",
+    "eval:aggregate": "node evaluation/aggregate.js",
+    "eval:plot": "python3 evaluation/plot.py",
+    "eval": "npm run eval:generate && npm run eval:metrics && npm run eval:gas && npm run eval:aggregate && npm run eval:plot"
   },
   "keywords": [],
   "author": "",
